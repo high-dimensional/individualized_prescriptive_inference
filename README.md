@@ -4,7 +4,7 @@ The code and data repository relate to the following [article](https://www.natur
 ```
 @article{giles2025individualized,
   title={Individualized prescriptive inference in ischaemic stroke},
-  author={Giles, Dominic and Foulon, Chris and Pombo, Guilherme and Ruffle, James K and Xu, Tianbo and J{\"a}ger, H Rolf and Cardoso, Jorge and Ourselin, Sebastien and Rees, Geraint and Jha, Ashwani and others},
+  author={Giles, Dominic and Foulon, Chris and Pombo, Guilherme and Ruffle, James K and Xu, Tianbo and J{\"a}ger, H Rolf and Cardoso, Jorge and Ourselin, Sebastien and Rees, Geraint and Jha, Ashwani and Nachev, Parashkev},
   journal={Nature Communications},
   volume={16},
   number={1},
